@@ -1,12 +1,11 @@
-{{> header}}
+<h1>{{title}}</h1>
+<p>This travel page is rendering through MVC + Handlebars.</p>
 
-<main style="padding: 20px;">
-  <h1>{{title}}</h1>
-  <p>This travel page is rendering through MVC + Handlebars.</p>
+{{#each trips}}
+  <hr />
+  <h2>{{this.name}}</h2>
+  <p>{{this.description}}</p>
+  <img src="/{{this.image}}" alt="{{this.name}}" style="max-width:300px;" />
+{{/each}}
 
-  <p>
-    <a href="/">Back Home</a>
-  </p>
-</main>
-
-{{> footer}}
+<p><a href="/">Back Home</a></p>
