@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Hawaii",
+    "description": "Hawaii - A tropical getaway with beaches and sunshine.",
+    "image": "images/kayak.jpg"
+  },
+  {
+    "name": "Iceland",
+    "description": "Iceland - Explore glaciers, volcanoes, and northern lights.",
+    "image": "images/reef1.jpg"
+  },
+  {
+    "name": "Paris",
+    "description": "Paris - Culture, food, and historic landmarks.",
+    "image": "images/reef2.jpg"
+  }
+]
