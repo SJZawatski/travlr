@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Costa Rica Adventure",
+    "length": "7 days",
+    "start": "San José",
+    "resort": "Rainforest Lodge",
+    "perPerson": 1800,
+    "image": "costa-rica.jpg",
+    "description": "Explore rainforests, waterfalls, and wildlife."
+  },
+  {
+    "name": "Alaskan Cruise",
+    "length": "10 days",
+    "start": "Seattle",
+    "resort": "Northern Seas Cruise",
+    "perPerson": 2500,
+    "image": "alaska.jpg",
+    "description": "Cruise through glaciers and scenic Alaskan waters."
+  }
+]
