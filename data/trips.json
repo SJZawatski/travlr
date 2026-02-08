@@ -1,17 +1,22 @@
 [
   {
-    "name": "Hawaii",
-    "description": "Hawaii - A tropical getaway with beaches and sunshine.",
-    "image": "images/kayak.jpg"
+    "code": "CR001",
+    "name": "Costa Rica Adventure",
+    "length": "7 days",
+    "start": "San Jose",
+    "resort": "Rainforest Lodge",
+    "perPerson": 1800,
+    "image": "costa-rica.jpg",
+    "description": "Explore rainforests, waterfalls, and wildlife."
   },
   {
-    "name": "Iceland",
-    "description": "Iceland - Explore glaciers, volcanoes, and northern lights.",
-    "image": "images/reef1.jpg"
-  },
-  {
-    "name": "Paris",
-    "description": "Paris - Culture, food, and historic landmarks.",
-    "image": "images/reef2.jpg"
+    "code": "AK001",
+    "name": "Alaskan Cruise",
+    "length": "10 days",
+    "start": "Seattle",
+    "resort": "Northern Seas Cruise",
+    "perPerson": 2500,
+    "image": "alaska.jpg",
+    "description": "Cruise through glaciers and scenic Alaskan waters."
   }
 ]
