@@ -1,0 +1,25 @@
+<h2>Trips</h2>
+
+<table class="trip-table">
+  <thead>
+    <tr>
+      <th>Code</th>
+      <th>Name</th>
+      <th>Length</th>
+      <th>Start</th>
+      <th>Resort</th>
+      <th>Per Person</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr *ngFor="let trip of trips">
+      <td>{{ trip.code }}</td>
+      <td>{{ trip.name }}</td>
+      <td>{{ trip.length }}</td>
+      <td>{{ trip.start }}</td>
+      <td>{{ trip.resort }}</td>
+      <td>${{ trip.perPerson }}</td>
+    </tr>
+  </tbody>
+</table>

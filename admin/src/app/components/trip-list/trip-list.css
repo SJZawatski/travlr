@@ -1,0 +1,23 @@
+.trip-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.trip-table th,
+.trip-table td {
+  padding: 10px;
+  border-bottom: 1px solid #444;
+  text-align: left;
+}
+
+.trip-table th {
+  background-color: #1e1e1e;
+  color: #00c3ff;
+  font-weight: bold;
+}
+
+.trip-table tr:hover {
+  background-color: #222;
+}
